@@ -1,0 +1,20 @@
+# تعطيل الوصول إلى المجلدات الحساسة
+<FilesMatch "\.(json|log|env)$">
+  Order Allow,Deny
+  Deny from all
+</FilesMatch>
+
+# منع النقر الاحتيالي (Clickjacking)
+Header set X-Frame-Options "DENY"
+
+# منع MIME-type sniffing
+Header set X-Content-Type-Options "nosniff"
+
+# تفعيل الحماية ضد XSS
+Header set X-XSS-Protection "1; mode=block"
+
+# تعيين سياسة المرجع (Referrer Policy)
+Header set Referrer-Policy "strict-origin-when-cross-origin"
+
+# تعيين HSTS لفرض HTTPS
+Header set Strict-Transport-Security "max-age=31536000; includeSubDomains"

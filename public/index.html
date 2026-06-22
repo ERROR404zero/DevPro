@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' https://devpro.com; frame-src 'self' https://www.youtube.com https://player.vimeo.com;">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DevPro - شركة متخصصة في تطوير البرمجيات والحلول الرقمية، تصميم وتطوير المواقع الإلكترونية، تطبيقات الهواتف الذكية، وأنظمة إدارة الأعمال">
+    <meta name="keywords" content="تطوير برمجيات, تصميم مواقع, تطبيقات جوال, حلول رقمية, DevPro, أمن سيبراني">
+    <meta property="og:title" content="DevPro - الحلول الرقمية المتكاملة">
+    <meta property="og:description" content="DevPro - شركة متخصصة في تطوير البرمجيات والحلول الرقمية، نحول الأفكار إلى منتجات رقمية احترافية">
+    <meta property="og:image" content="https://devpro.com/social-preview.jpg">
+    <meta property="og:url" content="https://devpro.com/">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>DevPro - الحلول الرقمية المتكاملة</title>
+    <style>
+        /* تنسيقات إضافية للصور */
+        .hero-section {
+            position: relative;
+            padding: 2rem 0;
+            min-height: 300px;
+            overflow: hidden;
+        }
+        .hero-section .container {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+        }
+        .hero-image-right, .hero-image-left {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 300px;
+            max-width: 100%;
+            max-height: 300px;
+            height: auto;
+            z-index: 1;
+            opacity: 0.8;
+        }
+        .hero-image-right {
+            right: 0;
+        }
+        .hero-image-left {
+            left: 0;
+        }
+        .hero-section p, .mission-card p {
+            line-height: 1.6;
+            margin: 10px 0;
+            word-spacing: normal;
+        }
+        .navbar ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+        .navbar a {
+            color: var(--light-color, white);
+            text-decoration: none;
+            font-weight: 700;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: all 0.3s;
+            white-space: nowrap;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .auth-buttons {
+            position: absolute;
+            left: 20px;
+            top: 20px;
+            display: flex;
+            gap: 10px;
+        }
+        .btn {
+            padding: 8px 15px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s;
+            white-space: nowrap;
+            font-family: 'Cairo', sans-serif;
+        }
+        .register-btn {
+            background-color: #f59e0b;
+            color: #1e3a8a;
+            border: 1px solid #f59e0b;
+        }
+        .register-btn:hover {
+            background-color: #d97706;
+        }
+        @media (max-width: 768px) {
+            .auth-buttons {
+                position: static;
+                justify-content: flex-end;
+                margin-bottom: 15px;
+            }
+            .header .container {
+                flex-direction: column;
+            }
+            .navbar ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .navbar a {
+                padding: 0.3rem 0.7rem;
+            }
+            .hero-image-right, .hero-image-left {
+                width: 150px;
+                max-height: 150px;
+                opacity: 0.6;
+            }
+        }
+        @media (max-width: 480px) {
+            .hero-image-right, .hero-image-left {
+                display: none;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="/css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/fontawesome/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="auth-buttons">
+                <a href="/contact.html" class="btn register-btn"><i class="fas fa-phone"></i> تواصل معنا</a>
+            </div>
+            <div class="logo">
+                <img src="images/logo.png" alt="DevPro">
+                <h1><i class="fas fa-code" style="margin-left: 10px;"></i>DevPro</h1>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="/" class="active"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="/services.html"><i class="fas fa-cogs"></i> خدماتنا</a></li>
+                    <li><a href="/articles.html"><i class="fas fa-newspaper"></i> المقالات التقنية</a></li>
+                    <li><a href="/projects.html"><i class="fas fa-project-diagram"></i> مشاريعنا</a></li>
+                    <li><a href="/about.html"><i class="fas fa-info-circle"></i> من نحن</a></li>
+                    <li><a href="/quote.html"><i class="fas fa-calculator"></i> طلب عرض سعر</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="hero-section">
+            <img src="/images/right-image.png" alt="Right Image" class="hero-image-right">
+            <img src="/images/left-image.png" alt="Left Image" class="hero-image-left">
+            <div class="container">
+                <h2><i class="fas fa-rocket"></i> DevPro - حيث تتحول الأفكار إلى منتجات رقمية!</h2>
+                <p><i class="fas fa-quote-right"></i> شركة متخصصة في تطوير البرمجيات والحلول الرقمية، نقدم خدمات تصميم وتطوير المواقع الإلكترونية، تطبيقات الهواتف الذكية، أنظمة إدارة الأعمال، والبرمجيات المخصصة حسب احتياجات العملاء. نعمل على تحويل أفكارك إلى منتجات رقمية احترافية باستخدام أحدث التقنيات، مع التركيز على الجودة، الأداء، وتجربة المستخدم.</p>
+                <div class="cta-buttons">
+                    <a href="/services.html" class="btn primary-btn"><i class="fas fa-cogs"></i> استكشف خدماتنا</a>
+                    <a href="/quote.html" class="btn secondary-btn"><i class="fas fa-calculator"></i> اطلب عرض سعر</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="mission-section">
+            <div class="container">
+                <h3><i class="fas fa-bullseye"></i> خدماتنا المتخصصة</h3>
+                <div class="mission-grid">
+                    <div class="mission-card">
+                        <h4><i class="fas fa-laptop-code"></i> تصميم وتطوير المواقع</h4>
+                        <p>نقدم حلولاً متكاملة لتصميم وتطوير المواقع الإلكترونية بأنواعها (شركات، متاجر، منصات، مدونات) بأحدث التقنيات مثل React، Next.js، وWordPress.</p>
+                    </div>
+                    <div class="mission-card">
+                        <h4><i class="fas fa-mobile-alt"></i> تطبيقات الهواتف الذكية</h4>
+                        <p>نطور تطبيقات Android و iOS احترافية باستخدام Flutter و React Native، مع التركيز على تجربة المستخدم والأداء العالي.</p>
+                    </div>
+                    <div class="mission-card">
+                        <h4><i class="fas fa-building"></i> أنظمة إدارة الأعمال</h4>
+                        <p>نصمم أنظمة إدارة متكاملة (ERP، CRM، أنظمة المخزون، الفواتير) لتنظيم عملك وزيادة الإنتاجية باستخدام Laravel و Vue.js.</p>
+                    </div>
+                    <div class="mission-card">
+                        <h4><i class="fas fa-puzzle-piece"></i> برمجيات مخصصة</h4>
+                        <p>نطور برمجيات مصممة خصيصاً حسب احتياجاتك، مهما كان حجم مشروعك أو تعقيده، باستخدام أفضل الممارسات والتقنيات المناسبة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="latest-news">
+            <div class="container">
+                <h3><i class="fas fa-newspaper"></i> مقالات تقنية شاملة</h3>
+                <div class="news-ticker">
+                    <div class="news-item">
+                        <p>ننشر مقالات تقنية متخصصة في الأمن السيبراني، أحدث التقنيات، تطوير البرمجيات، الذكاء الاصطناعي، وإنترنت الأشياء، وكل ما يهم المطورين والشركات.</p>
+                    </div>
+                </div>
+                <a href="/articles.html" class="see-more"><i class="fas fa-arrow-circle-left"></i> اقرأ المزيد من المقالات</a>
+
+                <!-- فيديو تعريفي عن DevPro -->
+                <div class="video-container" style="margin-top: 2rem; text-align: center;">
+                    <h4 style="margin-bottom: 1rem;"><i class="fas fa-play-circle"></i> شاهد: كيف نحول الأفكار إلى منتجات رقمية</h4>
+                    <video width="100%" max-width="720px" height="315" controls style="border-radius: 12px; border: 1px solid #2563eb;">
+                        <source src="https://devpro.com/media/devpro-intro.mp4" type="video/mp4">
+                        <p style="color: #fff;">متصفحك لا يدعم عرض الفيديو. يمكنك <a href="https://devpro.com/media/devpro-intro.mp4" style="color: #2563eb;">تحميل الفيديو</a> مباشرة.</p>
+                    </video>
+                    <p style="color: #94a3b8; font-size: 0.9rem; margin-top: 0.5rem;">فيديو تعريفي يوضح رحلة تحويل الفكرة إلى منتج رقمي مع DevPro</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h4><i class="fas fa-code"></i>DevPro</h4>
+                    <p>شركة متخصصة في تطوير البرمجيات والحلول الرقمية، نحول الأفكار إلى منتجات رقمية احترافية باستخدام أحدث التقنيات، مع التركيز على الجودة، الأداء، وتجربة المستخدم.</p>
+                </div>
+                <div class="footer-section links">
+                    <h4><i class="fas fa-link"></i> روابط سريعة</h4>
+                    <ul>
+                        <li><a href="/"><i class="fas fa-home"></i> الرئيسية</a></li>
+                        <li><a href="/services.html"><i class="fas fa-cogs"></i> خدماتنا</a></li>
+                        <li><a href="/articles.html"><i class="fas fa-newspaper"></i> المقالات التقنية</a></li>
+                        <li><a href="/projects.html"><i class="fas fa-project-diagram"></i> مشاريعنا</a></li>
+                        <li><a href="/about.html"><i class="fas fa-info-circle"></i> من نحن</a></li>
+                        <li><a href="/quote.html"><i class="fas fa-calculator"></i> طلب عرض سعر</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section contact">
+                    <h4><i class="fas fa-envelope"></i> تواصل معنا</h4>
+                    <p><i class="fas fa-at"></i> البريد الإلكتروني: info@devpro.com</p>
+                    <p><i class="fas fa-phone"></i> الهاتف: +123 456 7890</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i> Twitter</a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i> YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="disclaimer"><i class="fas fa-copyright"></i> 2026 DevPro - جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

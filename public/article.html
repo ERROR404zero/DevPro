@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DevPro - مقالات تقنية شاملة في الأمن السيبراني، تطوير البرمجيات، والتكنولوجيا">
+    <title>DevPro - مقال تقني</title>
+    <link rel="stylesheet" href="/css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/fontawesome/all.min.css">
+    <style>
+        .article-section {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            border: 1px solid var(--primary-color);
+        }
+        .article-section h2 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        .article-section .summary {
+            font-size: 1.1rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+            padding: 0.5rem;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+        }
+        .article-section .date {
+            font-size: 0.9rem;
+            color: var(--light-color);
+            margin-bottom: 1rem;
+        }
+        .article-section .content {
+            font-size: 1rem;
+            color: var(--light-color);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+        .article-section .content h3 {
+            color: var(--primary-color);
+            margin-top: 1.5rem;
+        }
+        .loading-spinner {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin: 2rem 0;
+        }
+        .error-message {
+            text-align: center;
+            color: var(--danger-color);
+            margin: 2rem 0;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="/images/logo.png" alt="DevPro">
+                <h1><i class="fas fa-code" style="margin-left: 10px;"></i>DevPro</h1>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="/"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="/services.html"><i class="fas fa-cogs"></i> خدماتنا</a></li>
+                    <li><a href="/articles.html"><i class="fas fa-newspaper"></i> المقالات التقنية</a></li>
+                    <li><a href="/projects.html"><i class="fas fa-project-diagram"></i> مشاريعنا</a></li>
+                    <li><a href="/about.html"><i class="fas fa-info-circle"></i> من نحن</a></li>
+                    <li><a href="/contact.html"><i class="fas fa-envelope"></i> اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="article-section">
+            <div class="container">
+                <div class="loading-spinner" id="loadingSpinner">جارٍ تحميل المقال...</div>
+                <div class="error-message" id="errorMessage" style="display: none;">حدث خطأ أثناء تحميل المقال.</div>
+                <div id="article-content" style="display: none;">
+                    <h2 id="article-title"></h2>
+                    <div class="summary" id="article-summary"></div>
+                    <p class="date" id="article-date"></p>
+                    <div class="content" id="article-text"></div>
+                    <a href="/articles.html" class="btn secondary-btn">← عودة إلى المقالات</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h4><i class="fas fa-code"></i>DevPro</h4>
+                    <p>شركة متخصصة في تطوير البرمجيات والحلول الرقمية.</p>
+                </div>
+                <div class="footer-section links">
+                    <h4><i class="fas fa-link"></i> روابط سريعة</h4>
+                    <ul>
+                        <li><a href="/"><i class="fas fa-home"></i> الرئيسية</a></li>
+                        <li><a href="/services.html"><i class="fas fa-cogs"></i> خدماتنا</a></li>
+                        <li><a href="/articles.html"><i class="fas fa-newspaper"></i> المقالات التقنية</a></li>
+                        <li><a href="/about.html"><i class="fas fa-info-circle"></i> من نحن</a></li>
+                        <li><a href="/contact.html"><i class="fas fa-envelope"></i> اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section contact">
+                    <h4><i class="fas fa-envelope"></i> تواصل معنا</h4>
+                    <p><i class="fas fa-at"></i> info@devpro.com</p>
+                    <p><i class="fas fa-phone"></i> +123 456 7890</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i> Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p><i class="fas fa-copyright"></i> 2026 DevPro</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/loadArticle.js"></script>
+</body>
+</html>

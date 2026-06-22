@@ -1,0 +1,70 @@
+[build]
+  publish = "public"
+  command = "echo 'No build command required for static site'"
+  functions = "netlify/functions"
+
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self' https://anonymous-islamic.netlify.app; script-src 'self'  https://cdn.jsdelivr.net https://challenges.cloudflare.com https://api.emailjs.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' https://anonymous-islamic.netlify.app https://cdn.jsdelivr.net https://www.youtube.com https://player.vimeo.com blob:; connect-src 'self' https://api.emailjs.com https://challenges.cloudflare.com netlify/functions; frame-src https://www.youtube.com https://player.vimeo.com https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self';"
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    X-XSS-Protection = "1; mode=block"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+
+[[headers]]
+  for = "/media/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+
+[[redirects]]
+  from = "/article"
+  to = "/article.html"
+  status = 301
+  force = true
+  query = ":query"
+
+[[redirects]]
+  from = "/news-item"
+  to = "/news-item.html"
+  status = 301
+  force = true
+  query = ":query"
+
+[[redirects]]
+  from = "/story"
+  to = "/story.html"
+  status = 301
+  force = true
+  query = ":query"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

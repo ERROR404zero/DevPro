@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DevPro - مشاريعنا في تطوير البرمجيات والحلول الرقمية">
+    <title>DevPro - مشاريعنا</title>
+    <link rel="stylesheet" href="/css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/fontawesome/all.min.css">
+    <style>
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .project-card {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid var(--primary-color);
+            transition: all 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px rgba(37, 99, 235, 0.3);
+        }
+        .project-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+        .project-card .tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+        .project-card .tech span {
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="/images/logo.png" alt="DevPro">
+                <h1><i class="fas fa-code" style="margin-left: 10px;"></i>DevPro</h1>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="/"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="/services.html"><i class="fas fa-cogs"></i> خدماتنا</a></li>
+                    <li><a href="/articles.html"><i class="fas fa-newspaper"></i> المقالات التقنية</a></li>
+                    <li><a href="/projects.html" class="active"><i class="fas fa-project-diagram"></i> مشاريعنا</a></li>
+                    <li><a href="/about.html"><i class="fas fa-info-circle"></i> من نحن</a></li>
+                    <li><a href="/contact.html"><i class="fas fa-envelope"></i> اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="projects-section">
+            <div class="container">
+                <h2><i class="fas fa-project-diagram"></i> مشاريعنا</h2>
+                <p style="color: var(--light-color); margin-bottom: 1.5rem;">نفخر بتقديم مجموعة من المشاريع المتنوعة التي تعكس خبرتنا في مجالات تطوير البرمجيات والحلول الرقمية.</p>
+                
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <h3>منصة التجارة الإلكترونية</h3>
+                        <p>منصة متكاملة للبيع عبر الإنترنت تشمل نظام إدارة المنتجات، الدفع الإلكتروني، وإدارة الطلبات.</p>
+                        <div class="tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Stripe</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <h3>تطبيق توصيل الطعام</h3>
+                        <p>تطبيق جوال يربط المطاعم بالعملاء، مع نظام تتبع الطلبات وتقييم الخدمة.</p>
+                        <div class="tech">
+                            <span>Flutter</span>
+                            <span>Firebase</span>
+                            <span>Google Maps API</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <h3>نظام إدارة الموارد البشرية</h3>
+                        <p>نظام شامل لإدارة الموظفين، الحضور والانصراف، الرواتب، والإجازات.</p>
+                        <div class="tech">
+                            <span>Laravel</span>
+                            <span>Vue.js</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <h3>منصة التعليم عن بعد</h3>
+                        <p>منصة تفاعلية للتعلم عن بعد تشمل الفصول الافتراضية، الاختبارات، وإدارة المحتوى.</p>
+                        <div class="tech">
+                            <span>Next.js</span>
+                            <span>WebRTC</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h4><i class="fas fa-code"></i>DevPro</h4>
+                    <p>شركة متخصصة في تطوير البرمجيات والحلول الرقمية.</p>
+                </div>
+                <div class="footer-section links">
+                    <h4><i class="fas fa-link"></i> روابط سريعة</h4>
+                    <ul>
+                        <li><a href="/"><i class="fas fa-home"></i> الرئيسية</a></li>
+                        <li><a href="/services.html"><i class="fas fa-cogs"></i> خدماتنا</a></li>
+                        <li><a href="/articles.html"><i class="fas fa-newspaper"></i> المقالات التقنية</a></li>
+                        <li><a href="/projects.html"><i class="fas fa-project-diagram"></i> مشاريعنا</a></li>
+                        <li><a href="/about.html"><i class="fas fa-info-circle"></i> من نحن</a></li>
+                        <li><a href="/contact.html"><i class="fas fa-envelope"></i> اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section contact">
+                    <h4><i class="fas fa-envelope"></i> تواصل معنا</h4>
+                    <p><i class="fas fa-at"></i> info@devpro.com</p>
+                    <p><i class="fas fa-phone"></i> +123 456 7890</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i> Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p><i class="fas fa-copyright"></i> 2026 DevPro</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/projects.js"></script>
+</body>
+</html>

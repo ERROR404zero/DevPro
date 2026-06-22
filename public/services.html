@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DevPro - خدماتنا في تطوير البرمجيات والحلول الرقمية">
+    <title>DevPro - خدماتنا</title>
+    <link rel="stylesheet" href="/css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/fontawesome/all.min.css">
+    <style>
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .service-card {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            border-radius: 8px;
+            border: 1px solid var(--primary-color);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px rgba(37, 99, 235, 0.2);
+        }
+        .service-card i {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        .service-card h3 {
+            color: var(--light-color);
+            margin-bottom: 0.5rem;
+        }
+        .service-card p {
+            color: var(--light-color);
+            opacity: 0.8;
+            line-height: 1.6;
+        }
+        .service-card .btn {
+            margin-top: 1rem;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="/images/logo.png" alt="DevPro">
+                <h1><i class="fas fa-code" style="margin-left: 10px;"></i>DevPro</h1>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="/"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="/services.html" class="active"><i class="fas fa-cogs"></i> خدماتنا</a></li>
+                    <li><a href="/articles.html"><i class="fas fa-newspaper"></i> المقالات التقنية</a></li>
+                    <li><a href="/projects.html"><i class="fas fa-project-diagram"></i> مشاريعنا</a></li>
+                    <li><a href="/about.html"><i class="fas fa-info-circle"></i> من نحن</a></li>
+                    <li><a href="/contact.html"><i class="fas fa-envelope"></i> اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="services-section">
+            <div class="container">
+                <h2><i class="fas fa-cogs"></i> خدماتنا</h2>
+                <p style="color: var(--light-color); margin-bottom: 1.5rem;">نقدم مجموعة متكاملة من الخدمات الرقمية لتلبية احتياجات عملائنا من الأفراد والشركات.</p>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>تصميم وتطوير المواقع</h3>
+                        <p>نقدم حلولاً متكاملة لتصميم وتطوير المواقع الإلكترونية بأنواعها (شركات، متاجر، منصات، مدونات) بأحدث التقنيات مثل React، Next.js، وWordPress.</p>
+                        <a href="/contact.html" class="btn secondary-btn">اطلب الخدمة</a>
+                    </div>
+                    
+                    <div class="service-card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>تطبيقات الهواتف الذكية</h3>
+                        <p>نطور تطبيقات Android و iOS احترافية باستخدام Flutter و React Native، مع التركيز على تجربة المستخدم والأداء العالي.</p>
+                        <a href="/contact.html" class="btn secondary-btn">اطلب الخدمة</a>
+                    </div>
+                    
+                    <div class="service-card">
+                        <i class="fas fa-building"></i>
+                        <h3>أنظمة إدارة الأعمال</h3>
+                        <p>نصمم أنظمة إدارة متكاملة (ERP، CRM، أنظمة المخزون، الفواتير) لتنظيم عملك وزيادة الإنتاجية باستخدام Laravel و Vue.js.</p>
+                        <a href="/contact.html" class="btn secondary-btn">اطلب الخدمة</a>
+                    </div>
+                    
+                    <div class="service-card">
+                        <i class="fas fa-puzzle-piece"></i>
+                        <h3>برمجيات مخصصة</h3>
+                        <p>نطور برمجيات مصممة خصيصاً حسب احتياجاتك، مهما كان حجم مشروعك أو تعقيده، باستخدام أفضل الممارسات والتقنيات المناسبة.</p>
+                        <a href="/contact.html" class="btn secondary-btn">اطلب الخدمة</a>
+                    </div>
+                    
+                    <div class="service-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>الأمن السيبراني</h3>
+                        <p>نقدم استشارات وحلول أمنية لحماية أنظمتك وبياناتك من الاختراقات والهجمات الإلكترونية.</p>
+                        <a href="/contact.html" class="btn secondary-btn">اطلب الخدمة</a>
+                    </div>
+                    
+                    <div class="service-card">
+                        <i class="fas fa-cloud"></i>
+                        <h3>الحلول السحابية</h3>
+                        <p>نقدم حلولاً سحابية متكاملة تشمل الاستضافة، التخزين، وإدارة البنية التحتية باستخدام AWS، Azure، وGoogle Cloud.</p>
+                        <a href="/contact.html" class="btn secondary-btn">اطلب الخدمة</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h4><i class="fas fa-code"></i>DevPro</h4>
+                    <p>شركة متخصصة في تطوير البرمجيات والحلول الرقمية.</p>
+                </div>
+                <div class="footer-section links">
+                    <h4><i class="fas fa-link"></i> روابط سريعة</h4>
+                    <ul>
+                        <li><a href="/"><i class="fas fa-home"></i> الرئيسية</a></li>
+                        <li><a href="/services.html"><i class="fas fa-cogs"></i> خدماتنا</a></li>
+                        <li><a href="/articles.html"><i class="fas fa-newspaper"></i> المقالات التقنية</a></li>
+                        <li><a href="/projects.html"><i class="fas fa-project-diagram"></i> مشاريعنا</a></li>
+                        <li><a href="/about.html"><i class="fas fa-info-circle"></i> من نحن</a></li>
+                        <li><a href="/contact.html"><i class="fas fa-envelope"></i> اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section contact">
+                    <h4><i class="fas fa-envelope"></i> تواصل معنا</h4>
+                    <p><i class="fas fa-at"></i> info@devpro.com</p>
+                    <p><i class="fas fa-phone"></i> +123 456 7890</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i> Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p><i class="fas fa-copyright"></i> 2026 DevPro</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/services.js"></script>
+</body>
+</html>

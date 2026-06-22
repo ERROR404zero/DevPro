@@ -1,0 +1,22 @@
+{
+  
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "anonymous-islamic",
+  "version": "1.0.0",
+  "description": "Anonymous Islamic Website",
+  "scripts": {
+    "start": "netlify dev",
+    "build": "mkdir -p public/libs && cp -r node_modules/@emailjs public/libs/emailjs && echo 'Building the project...'"
+  },
+  "dependencies": {
+    "@emailjs/browser": "^3.11.0",
+    "@emailjs/nodejs": "^5.0.2",
+    "dompurify": "^3.2.6",
+    "dotenv": "^16.5.0",
+    "node-fetch": "^2.7.0",
+    "sanitize-html": "^2.17.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.28.0"
+  }
+}

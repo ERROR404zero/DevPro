@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DevPro - اتصل بنا لطلب الخدمات أو الاستشارات">
+    <title>DevPro - اتصل بنا</title>
+    <link rel="stylesheet" href="/css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/fontawesome/all.min.css">
+    <style>
+        .contact-section {
+            padding: 3rem 0;
+        }
+        .contact-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .contact-info {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            border-radius: 8px;
+            border: 1px solid var(--primary-color);
+        }
+        .contact-info h3 {
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+        .contact-info p {
+            margin-bottom: 1rem;
+            color: var(--light-color);
+        }
+        .contact-info i {
+            color: var(--primary-color);
+            width: 2rem;
+        }
+        .contact-form {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            border-radius: 8px;
+            border: 1px solid var(--primary-color);
+        }
+        .contact-form h3 {
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--light-color);
+        }
+        .form-group input, .form-group textarea, .form-group select {
+            width: 100%;
+            padding: 0.5rem;
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--primary-color);
+            border-radius: 4px;
+            color: var(--light-color);
+        }
+        .form-group input:focus, .form-group textarea:focus {
+            border-color: var(--secondary-color);
+            outline: none;
+        }
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        .btn.primary-btn {
+            width: 100%;
+            padding: 0.75rem;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="/images/logo.png" alt="DevPro">
+                <h1><i class="fas fa-code" style="margin-left: 10px;"></i>DevPro</h1>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="/"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="/services.html"><i class="fas fa-cogs"></i> خدماتنا</a></li>
+                    <li><a href="/articles.html"><i class="fas fa-newspaper"></i> المقالات التقنية</a></li>
+                    <li><a href="/projects.html"><i class="fas fa-project-diagram"></i> مشاريعنا</a></li>
+                    <li><a href="/about.html"><i class="fas fa-info-circle"></i> من نحن</a></li>
+                    <li><a href="/contact.html" class="active"><i class="fas fa-envelope"></i> اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="contact-section">
+            <div class="container">
+                <h2><i class="fas fa-envelope"></i> اتصل بنا</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3><i class="fas fa-info-circle"></i> معلومات التواصل</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> العنوان: شارع التقنية، المدينة الرقمية</p>
+                        <p><i class="fas fa-phone"></i> الهاتف: +123 456 7890</p>
+                        <p><i class="fas fa-envelope"></i> البريد الإلكتروني: info@devpro.com</p>
+                        <p><i class="fas fa-clock"></i> ساعات العمل: الأحد - الخميس 9:00 ص - 6:00 م</p>
+                        
+                        <h3 style="margin-top: 2rem;"><i class="fas fa-share-alt"></i> تابعنا على</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                            <a href="#" class="social-link"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i> Twitter</a>
+                            <a href="#" class="social-link"><i class="fab fa-youtube"></i> YouTube</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <h3><i class="fas fa-paper-plane"></i> أرسل لنا رسالة</h3>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">الاسم الكامل</label>
+                                <input type="text" id="name" name="name" required placeholder="أدخل اسمك...">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">البريد الإلكتروني</label>
+                                <input type="email" id="email" name="email" required placeholder="أدخل بريدك الإلكتروني...">
+                            </div>
+                            <div class="form-group">
+                                <label for="service">الخدمة المطلوبة</label>
+                                <select id="service" name="service">
+                                    <option value="">اختر الخدمة...</option>
+                                    <option value="website">تصميم وتطوير المواقع</option>
+                                    <option value="mobile">تطبيقات الهواتف الذكية</option>
+                                    <option value="business">أنظمة إدارة الأعمال</option>
+                                    <option value="custom">برمجيات مخصصة</option>
+                                    <option value="security">الأمن السيبراني</option>
+                                    <option value="cloud">الحلول السحابية</option>
+                                    <option value="other">خدمة أخرى</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">الرسالة</label>
+                                <textarea id="message" name="message" required placeholder="اكتب تفاصيل طلبك..."></textarea>
+                            </div>
+                            <button type="submit" class="btn primary-btn">إرسال الرسالة</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h4><i class="fas fa-code"></i>DevPro</h4>
+                    <p>شركة متخصصة في تطوير البرمجيات والحلول الرقمية.</p>
+                </div>
+                <div class="footer-section links">
+                    <h4><i class="fas fa-link"></i> روابط سريعة</h4>
+                    <ul>
+                        <li><a href="/"><i class="fas fa-home"></i> الرئيسية</a></li>
+                        <li><a href="/services.html"><i class="fas fa-cogs"></i> خدماتنا</a></li>
+                        <li><a href="/articles.html"><i class="fas fa-newspaper"></i> المقالات التقنية</a></li>
+                        <li><a href="/projects.html"><i class="fas fa-project-diagram"></i> مشاريعنا</a></li>
+                        <li><a href="/about.html"><i class="fas fa-info-circle"></i> من نحن</a></li>
+                        <li><a href="/contact.html"><i class="fas fa-envelope"></i> اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section contact">
+                    <h4><i class="fas fa-envelope"></i> تواصل معنا</h4>
+                    <p><i class="fas fa-at"></i> info@devpro.com</p>
+                    <p><i class="fas fa-phone"></i> +123 456 7890</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p><i class="fas fa-copyright"></i> 2026 DevPro</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/contact.js"></script>
+</body>
+</html>
